@@ -1,0 +1,26 @@
+[\build-system]
+requires = ["setuptools>=70", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[\project]
+name = "language-tutor"
+version = "0.1.0"
+description = "LLM-powered language tutor"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = []
+
+[\project.optional-dependencies]
+dev = [
+  "ruff",
+]
+
+[\tool.setuptools]
+package-dir = {"" = "src"}
+
+[\tool.setuptools.packages.find]
+where = ["src"]
+
+[\tool.ruff]
+line-length = 100
+
